@@ -1,0 +1,39 @@
+enroll S001
+enroll S002
+enroll S003
+enroll S004
+enroll S005
+enroll S006
+enroll S007
+enroll S008
+enroll S009
+enroll S010
+enroll S011
+enroll S012
+enroll S013
+enroll S014
+enroll S015
+enroll S016
+enroll S017
+enroll S018
+enroll S019
+enroll S020
+enroll S021
+enroll S022
+enroll S023
+enroll S024
+enroll S025
+enroll S026
+enroll S027
+enroll S028
+enroll S029
+enroll S030
+enroll S031
+enroll S032
+enroll S036
+enroll S999
+status
+drop S001
+drop S001
+status
+exit
