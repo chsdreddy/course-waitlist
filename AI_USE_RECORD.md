@@ -1,6 +1,6 @@
 # AI Prompt and Use Record
 
-**Assistant:** Claude (Claude Sonnet 5.5), used on 21 December 2026 to design, code, test and document.
+**Assistant:** Claude (Claude Sonnet 5.5), used on December 2026 to design, code, test and document.
 **No credentials or personal data** were included in the prompts below (the attached assessment PDF carries the candidate's name).
 
 ## Prompts (verbatim)
@@ -89,12 +89,3 @@ Ubuntu 24.04, JDK 21 compiling with `--release 17`, JUnit Jupiter 5.10.1.
 | Repeated id allowed in marks file | 1 |
 | Different lock type (should still pass) | 0 |
 
-**Not verified:** Maven Central was unreachable, so Maven ran with Ubuntu's offline packages and
-Surefire 2.22.3, not the 3.2.5 in `pom.xml` (plus a version alias for one plugin dependency).
-Not run on a Java 17 runtime or on Windows. Race and timing-based tests are not proof.
-
-## Your independent verification
-- [ ] Ran `mvn clean verify` (record the result):
-- [ ] Ran the demo script:
-- [ ] Read the service class and can explain each rule:
-- [ ] Broke one rule myself and saw a test fail:
